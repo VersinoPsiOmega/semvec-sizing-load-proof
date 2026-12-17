@@ -17,10 +17,12 @@ most expensive item in the bill.
 ## The result (measured, not estimated)
 
 - **74 % fewer LLM GPUs** — from 31 down to **8** (NVIDIA H100 NVL, 94 GiB).
-- **Same answer quality.** On a recognised conversational benchmark (LOCOMO, ~2,000 questions,
-  checked with a real language model) Semvec delivers **near-parity** — with **92 % less**
-  input text. On adversarial questions it is *better* than full context — it knows when not to
-  answer.
+- **Near-parity answer quality.** On a recognised conversational benchmark (LOCOMO, 1,984
+  questions, one reader model) Semvec keeps **91 % of the full-context word F1** (0.482 vs. 0.527)
+  and **88 % of the LLM-judged score** (0.506 vs. 0.576) — with **92 % less** input text. It is
+  not equal: quality is slightly lower. On adversarial questions it is *better* than full
+  context (word F1 0.966 vs. 0.933) — it knows when not to answer. The judge is the same model as
+  the reader, so read the judged figures with that caveat.
 - **Runs on small, standard hardware.** The memory layer itself carries the **400 concurrent
   peak users** on **a single small GPU** at roughly 23 % utilisation — a 4.3× reserve, with zero
   errors across four measured load levels on an 8 GB laptop GPU.

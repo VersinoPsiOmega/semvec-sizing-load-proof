@@ -42,6 +42,10 @@ Nothing in `results/` is unexplained.
 | `load_rerank_400vu.json` | Past the plateau: 147 embeds/s, latency rises instead of throughput |
 | `load_throughput.json` | 1,000 VU with 24 workers and no rerank: 85 embeds/s at only 82 % GPU — a saturated host, not a saturated memory layer |
 
+The `config.output` field inside `load_rerank_200vu.json` and `load_rerank_400vu.json` reads
+`ladder_200.json` / `ladder_400.json`, not the committed file names. That field is a label
+recorded by the run; the artefacts are left byte-for-byte as committed, and no figure depends on it.
+
 Third-party dataset text is not redistributed. The LOCOMO artefact carries metrics, token counts,
 conversation id and category but no question or gold-answer text; the LongBench-v2 artefact
 carries official item ids, the domain and length labels, the gold letter and the two predicted
