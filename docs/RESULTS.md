@@ -94,7 +94,7 @@ via `calibrate_vllm.py` against a live vLLM serving Qwen3.6-27B).
 ~22 per session). Every question is answered twice by a real LLM: **naive** (the whole
 conversation in the prompt) vs. **Semvec** (tuned retrieval: dense + BM25/RRF + cross-encoder
 rerank → top_k 15, 10k-character budget). Reader **Qwen3.6-27B**; scoring by word-level F1
-plus an LLM judge (LOCOMO-J, gpt-4o-mini); category 5 is adversarial (abstaining is correct).
+plus an LLM judge (LOCOMO-J scheme, served by the reader model itself, see the note below); category 5 is adversarial (abstaining is correct).
 
 | Metric | naive | with Semvec |
 |---|---|---|

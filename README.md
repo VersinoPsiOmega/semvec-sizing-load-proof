@@ -33,8 +33,10 @@ against your own numbers instead of trusting ours.
 
 ## Results at a glance
 
-For a reference enterprise workload — ~2,000 staff, 2 bn tokens/month, 4:1 input:output, peak
-concurrency 400, TTFT p50 < 500 ms, strictly on-prem:
+For a reference enterprise workload — ~2,000 staff (2 bn tokens/month stated; the sizing model
+computes on the ~1,500 FTE actually generating load, i.e. 1.5 bn — see
+[docs/RESULTS.md](docs/RESULTS.md) §1), 4:1 input:output, peak concurrency 400, TTFT p50 < 500 ms,
+strictly on-prem:
 
 | | naive (full-context replay) | with a constant-cost memory layer |
 |---|---|---|

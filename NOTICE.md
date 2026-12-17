@@ -47,8 +47,8 @@ The measurements use publicly available models, each under its own licence:
 - `sentence-transformers/paraphrase-multilingual-mpnet-base-v2` (embedder, dim 768)
 - `cross-encoder/ms-marco-MiniLM-L-6-v2` (reranker)
 
-Reader models (Qwen3.6-27B, DeepSeek-V4-Flash) were accessed over an OpenAI-compatible endpoint
-and are not distributed here.
+The reader model for every quality measurement (Qwen3.6-27B, which also served as the LOCOMO
+judge) was accessed over an OpenAI-compatible endpoint and is not distributed here.
 
 ## Load driver
 
